@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Order Pricing System", "Order Pricing System\Order Pricing System.csproj", "{79062350-32D3-40B3-83DB-D0F70AE0F61C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{79062350-32D3-40B3-83DB-D0F70AE0F61C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{79062350-32D3-40B3-83DB-D0F70AE0F61C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{79062350-32D3-40B3-83DB-D0F70AE0F61C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{79062350-32D3-40B3-83DB-D0F70AE0F61C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
